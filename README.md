@@ -4,7 +4,7 @@ PyLink is a client-server chat program written to learn socket-level networking:
 
 My purpose was to close a gap in my networking knowledge. Almost everything I build talks over a network, but I had never written the socket-level code myself.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/8OXc4WsMVRs)
 
 # Network Communication
 
